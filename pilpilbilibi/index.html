@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pilpil哔哩哔哩官网_弹幕视频社区_二次元追番创作平台</title>
+<meta name="description" content="pilpil哔哩哔哩官网是面向年轻人的弹幕视频社区，汇聚番剧追更、原创投稿、直播互动与弹幕文化，提供pilpil官网入口、客户端下载与创作指南。">
+<meta name="keywords" content="pilpil哔哩哔哩官网,弹幕视频社区,二次元追番,UP主创作,虚拟主播,番剧更新">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="canonical" href="https://www.pilpil-bilibili.example/">
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-dark:#1739a8;
+  --brand-light:#e8effd;
+  --accent:#f0568a;
+  --accent-soft:#fde7ef;
+  --ink:#16203a;
+  --ink-soft:#4a5570;
+  --line:#dfe4f0;
+  --bg:#f4f6fc;
+  --surface:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,58,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:800}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(94%,var(--maxw));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1rem;top:1rem;border-radius:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.25rem;font-weight:900;letter-spacing:-.02em;
+  display:flex;align-items:center;gap:.5rem;
+  color:var(--brand);
+}
+.logo .dot{
+  width:1.5rem;height:1.5rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo span{color:var(--ink)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:var(--surface);
+  color:var(--ink);border-radius:10px;padding:.45rem .8rem;
+  font-size:.95rem;cursor:pointer;
+}
+.site-nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap;margin-left:auto}
+.site-nav a{
+  padding:.45rem .78rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  background:linear-gradient(160deg,#eef2ff 0%,#f7f9ff 45%,#fdeef5 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,6vw,4.2rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:38em}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(29,78,216,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:var(--surface);color:var(--brand-dark);border-color:#c9d4f2}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.9rem;padding-top:1.2rem;border-top:1px dashed #c9d4f2}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.86rem;color:var(--ink-soft)}
+.hero-art{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-light);border-radius:999px;
+  padding:.28rem .8rem;margin-bottom:.7rem;
+}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.3rem;box-shadow:0 2px 10px rgba(22,32,58,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d0f5}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.9rem}
+.tag{font-size:.76rem;color:var(--brand-dark);background:var(--brand-light);border-radius:999px;padding:.16rem .68rem}
+.tag.pink{color:#b62d5d;background:var(--accent-soft)}
+
+/* ===== Filter bar ===== */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);
+  background:var(--surface);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+  margin-left:auto;min-width:min(100%,240px);
+}
+.search-box input{border:0;outline:0;font-size:.94rem;flex:1;background:transparent;color:var(--ink);min-width:80px}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .85rem;font-size:.85rem;cursor:pointer;font-weight:700;
+}
+.search-hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem}
+.content-card{
+  display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s;
+}
+.content-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.content-card figure{margin:0;position:relative;background:#eef2ff}
+.content-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.content-card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.content-card h3{font-size:1.02rem;margin:0}
+.content-card p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.meta-row{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.76rem;color:#6a7590}
+.actions{display:flex;gap:.5rem;align-items:center;margin-top:.35rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .72rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== Feature band ===== */
+.band{background:linear-gradient(135deg,#1739a8,#3b62e8 60%,#7b46c8);color:#fff}
+.band h2,.band h3{color:#fff}
+.band p{color:#dfe6ff}
+.band .card{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);box-shadow:none;color:#fff}
+.band .card p{color:#e2e9ff}
+.band .card:hover{background:rgba(255,255,255,.16)}
+.band .eyebrow{background:rgba(255,255,255,.18);color:#fff}
+.band .stat b{color:#ffd7e6}
+
+/* ===== Two column prose ===== */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,2.6rem);align-items:start}
+.prose p{color:var(--ink-soft)}
+.prose h3{margin-top:1.4rem}
+.side-panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.side-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.side-panel li{display:flex;gap:.7rem;font-size:.92rem;color:var(--ink-soft)}
+.side-panel li b{color:var(--brand-dark)}
+.badge-num{
+  flex:0 0 auto;width:1.6rem;height:1.6rem;border-radius:9px;background:var(--brand-light);
+  color:var(--brand-dark);font-weight:800;font-size:.82rem;display:grid;place-items:center;
+}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.75rem}
+details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;transition:border-color .2s;
+}
+details:hover{border-color:#c3d0f5}
+details[open]{border-color:var(--brand);background:#fbfcff}
+summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.1rem;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{color:var(--ink-soft);font-size:.93rem;margin:.75rem 0 .1rem}
+
+/* ===== Timeline ===== */
+.timeline{display:grid;gap:1rem;border-left:2px solid #cdd8f6;padding-left:1.3rem;margin-left:.4rem}
+.timeline li{position:relative;list-style:none}
+.timeline li::before{
+  content:"";position:absolute;left:-1.75rem;top:.55rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+.timeline time{font-size:.8rem;font-weight:800;color:var(--brand-dark)}
+.timeline h3{font-size:1rem;margin:.15rem 0 .25rem}
+.timeline p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* ===== Footer ===== */
+.site-footer{background:#111a33;color:#c8d1e8;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93a0bf;
+}
+
+/* ===== Floating / toast ===== */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid #c3d0f5;
+  background:#fff;color:var(--brand-dark);font-size:1.05rem;font-weight:800;
+  box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;z-index:70;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  box-shadow:0 12px 28px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Modal ===== */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(17,26,51,.55);z-index:80;
+  display:grid;place-items:center;padding:1rem;opacity:0;pointer-events:none;transition:opacity .22s;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(12px);transition:transform .22s;
+  max-height:86vh;overflow:auto;
+}
+.modal-backdrop.show .modal{transform:translateY(0)}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal label{display:block;font-size:.88rem;font-weight:700;margin:.8rem 0 .3rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfcff;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    width:100%;margin-left:0;display:none;flex-direction:column;align-items:stretch;
+    gap:.25rem;padding:.5rem 0 .8rem;border-top:1px solid var(--line);
+  }
+  .site-nav.open{display:flex}
+  .site-nav a{padding:.6rem .8rem}
+  .search-box{margin-left:0;width:100%}
+  .hero-stats{gap:1.1rem}
+  .hero-art{order:-1}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:1.8rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"pilpil哔哩哔哩官网",
+  "alternateName":"pilpil",
+  "url":"https://www.pilpil-bilibili.example/",
+  "description":"pilpil哔哩哔哩官网是面向年轻人的弹幕视频社区，提供番剧追更、原创投稿、直播互动与弹幕文化内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"pilpil哔哩哔哩官网",
+    "url":"https://www.pilpil-bilibili.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.pilpil-bilibili.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="pilpil哔哩哔哩官网首页">
+      <span class="dot" aria-hidden="true"></span>pilpil<span>哔哩哔哩官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#about" class="active">社区概览</a>
+      <a href="#discover">内容频道</a>
+      <a href="#culture">弹幕文化</a>
+      <a href="#creator">创作指南</a>
+      <a href="#news">社区动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">pilpil哔哩哔哩官网 · 2026 新版</span>
+        <h1>pilpil哔哩哔哩官网，让每一帧热爱都被<em>弹幕</em>记住</h1>
+        <p class="lead">这里是 pilpil哔哩哔哩官网的品牌主页，一个以弹幕视频为核心的内容社区：番剧追更、原创投稿、直播间互动、二次元同人创作与虚拟主播演出，都在同一套清晰的观看体验里完成。无论你是每晚准点追番的观众，还是想把作品送到更多人面前的 UP 主，都能在 pilpil 官网上找到属于自己的位置。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#discover">浏览内容频道</a>
+          <a class="btn btn-ghost" href="#creator">UP 主创作指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1.2 亿</b><span>月活跃观众</span></div>
+          <div><b>380 万</b><span>在册 UP 主</span></div>
+          <div><b>4.6 万部</b><span>在线番剧与专题</span></div>
+          <div><b>96.4%</b><span>弹幕互动留存率</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1200&q=80" alt="pilpil哔哩哔哩官网首页的创作团队在剪辑室讨论弹幕视频项目" loading="eager" width="1200" height="900">
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社区概览</span>
+        <h2>pilpil 哔哩哔哩官网：一个以弹幕为共同语言的视频社区</h2>
+        <p>pilpil 相信，视频不只是被观看，更是被一起完成的。每条弹幕都是一次即时的回应，把散落在不同城市的观众连成同一场放映。官网把这种社区气质放在设计的第一位：清晰的频道结构、克制的视觉层次、移动端优先的阅读体验。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>弹幕实时同屏</h3>
+          <p>支持分层弹幕防遮挡、关键词屏蔽与礼仪提示，让追番弹幕成为氛围而不是噪音。观众可以自由开关弹幕透明度，找到最适合自己的观看密度。</p>
+          <div class="tag-row"><span class="tag">弹幕礼仪</span><span class="tag pink">同屏互动</span></div>
+        </article>
+        <article class="card">
+          <h3>番剧与专题追更</h3>
+          <p>每周新番时间表、专题合集与创作者解说配套上线，观众可以按兴趣订阅提醒，更新后第一时间回到 pilpil 官网继续观看。</p>
+          <div class="tag-row"><span class="tag">新番时间表</span><span class="tag pink">专题合集</span></div>
+        </article>
+        <article class="card">
+          <h3>UP 主创作支持</h3>
+          <p>从投稿审核到封面规范、从流量分发到创作激励，pilpil 官网为不同体量的 UP 主提供透明可查的成长路径与数据面板。</p>
+          <div class="tag-row"><span class="tag">投稿指引</span><span class="tag pink">数据看板</span></div>
+        </article>
+        <article class="card">
+          <h3>直播间与虚拟主播</h3>
+          <p>虚拟主播企划、歌回、游戏联动与粉丝互动在直播分区集中呈现，观众可预约开播提醒，并在弹幕里与主播实时对话。</p>
+          <div class="tag-row"><span class="tag">直播预约</span><span class="tag pink">虚拟主播</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="discover" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容频道</span>
+        <h2>在 pilpil 哔哩哔哩官网，按兴趣找到下一部想追的内容</h2>
+        <p>频道导航把动画、番剧解说、音乐翻唱、游戏实况、科技测评与生活向创作归为六条主线。点击标签筛选，或者直接搜索你想看的关键词，页面会即时给出可点击的结果。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>动画与番剧解说</h3>
+          <p>从季度新番导视到经典作品补番路线，UP 主用考据和分镜拆解把理解门槛降到最低。</p>
+        </article>
+        <article class="card">
+          <h3>音乐与翻唱现场</h3>
+          <p>翻唱、乐器演奏与原创音乐投稿共同构成社区的听觉角落，评论区常有乐手补充编曲细节。</p>
+        </article>
+        <article class="card">
+          <h3>游戏实况与赛事</h3>
+          <p>实况、攻略、赛事集锦与同人二创互相呼应，观众可以一边看直播一边补完剧情回顾。</p>
+        </article>
+        <article class="card">
+          <h3>科技与生活创作</h3>
+          <p>数码测评、手工制作、料理与校园记录，让二次元之外的日常兴趣也能被认真看见。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选内容</span>
+        <h2>本周 pilpil 哔哩哔哩官网推荐</h2>
+        <p>以下内容由编辑与观众共同筛选，涵盖追番、创作、直播与社区议题。使用下方标签进行筛选，也可以输入关键词检索标题、简介与标签。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="番剧" aria-pressed="false">番剧</button>
+        <button class="chip" data-filter="弹幕" aria-pressed="false">弹幕</button>
+        <button class="chip" data-filter="创作" aria-pressed="false">UP 主创作</button>
+        <button class="chip" data-filter="直播" aria-pressed="false">直播</button>
+        <label class="search-box">
+          <span class="skip">搜索内容</span>
+          <input type="search" id="searchInput" placeholder="搜索标题、简介或标签" aria-label="搜索内容">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">共 6 条精选内容，可按标签筛选或输入关键词搜索。</p>
+
+      <div class="card-grid" id="contentGrid">
+        <article class="content-card" data-tags="番剧 弹幕">
+          <figure><img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=800&q=80" alt="番剧新季开播画面，观众在 pilpil 显示弹幕同步滚动" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <div class="meta-row"><span>番剧</span><span>2026-12-01</span></div>
+            <h3>冬季新番时间表：十二部值得预约的作品</h3>
+            <p>整理本季开播档期与看点，并标注适合补番的经典前作，方便观众在 pilpil 官网直接订阅提醒。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="128">♥ 128</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="content-card" data-tags="弹幕 创作">
+          <figure><img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=80" alt="创作者在电脑前剪辑弹幕视频并查看数据面板" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <div class="meta-row"><span>UP 主创作</span><span>2026-11-29</span></div>
+            <h3>从零开始做一期高完成度的解说视频</h3>
+            <p>选题、脚本、素材授权、字幕与封面五个环节的实操经验，附常见审核退回原因说明。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="342">♥ 342</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="content-card" data-tags="直播 弹幕">
+          <figure><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80" alt="虚拟主播在直播间与观众弹幕互动" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <div class="meta-row"><span>直播</span><span>2026-11-27</span></div>
+            <h3>虚拟主播企划实录：一场歌回如何筹备</h3>
+            <p>从曲目编排到灯光脚本，一场三小时的歌回直播背后需要多久准备，观众弹幕如何影响节奏。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="207">♥ 207</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="content-card" data-tags="番剧 创作">
+          <figure><img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=80" alt="动画分镜稿与分镜镜头的解说素材" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <div class="meta-row"><span>番剧解说</span><span>2026-11-24</span></div>
+            <h3>分镜头里的叙事：用三分钟读懂一集动画</h3>
+            <p>拆解镜头语言与节奏设计，帮助观众在看番之外体会制作层面的用心，也适合作为创作者的拉片练习。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="156">♥ 156</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="content-card" data-tags="弹幕">
+          <figure><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="观众在手机端观看 pilpil 视频并发送弹幕" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <div class="meta-row"><span>社区文化</span><span>2026-11-20</span></div>
+            <h3>弹幕礼仪十条：让同屏观看更舒服</h3>
+            <p>不剧透、不刷屏、尊重不同观点，十条简明约定帮助新观众快速融入 pilpil 的弹幕氛围。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="489">♥ 489</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="content-card" data-tags="创作 直播">
+          <figure><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80" alt="UP 主在录音间录制翻唱音频" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <div class="meta-row"><span>音乐翻唱</span><span>2026-11-18</span></div>
+            <h3>小体量 UP 主的翻唱投稿复盘</h3>
+            <p>收录设备、混音流程与版权说明的完整记录，并对比不同封面对点击率的影响，适合新人参考。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="98">♥ 98</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="culture">
+    <div class="wrap">
+      <div class="split">
+        <div class="prose">
+          <span class="eyebrow">弹幕文化</span>
+          <h2>弹幕为什么是 pilpil 哔哩哔哩官网的灵魂</h2>
+          <p>在 pilpil，弹幕不是附属功能，而是内容的一部分。一句话飘过的瞬间，可能是几百人同时笑出来的时刻。这种同步感把单向观看变成共同参与，也让很多看似小众的选题获得了回响。</p>
+          <h3>从屏幕里长出来的共同记忆</h3>
+          <p>很多观众第一次记住一部番剧，是因为某个名场面里剧透被温柔地挡下；也有很多 UP 主第一次获得信心，是因为收到了一句“下次也要更新”。pilpil 官网在播放器中加入了弹幕礼仪引导和关键词屏蔽，让新观众更容易进入状态，也让老观众的体验不被破坏。</p>
+          <h3>弹幕也需要被设计</h3>
+          <p>默认透明度、字号层级、滚动速度分级与底部占用区，都是为了让弹幕可读而不遮住画面。观众可以在播放器里一键切换纯净模式，在重要剧情段落只保留高赞弹幕，这也成为 pilpil 官网在移动端被大量使用的原因之一。</p>
+          <h3>让评论和弹幕互相接续</h3>
+          <p>弹幕负责此刻的即时反应，评论区负责更长的讨论。每期视频下方，编辑会把有价值的长评置顶，观众也可以把一条弹幕复制到评论区继续展开，形成从瞬间到长期的讨论链条。</p>
+        </div>
+        <aside class="side-panel" aria-label="社区公约要点">
+          <h3>社区公约要点</h3>
+          <ul>
+            <li><span class="badge-num">1</span><span><b>不剧透</b>：在未标注剧透的视频中避免关键剧情描述。</span></li>
+            <li><span class="badge-num">2</span><span><b>不刷屏</b>：同一句弹幕重复发送会被折叠显示。</span></li>
+            <li><span class="badge-num">3</span><span><b>不攻击</b>：尊重不同审美与观点，争议请移步评论区。</span></li>
+            <li><span class="badge-num">4</span><span><b>不搬运</b>：转载内容需注明来源，尊重创作与版权。</span></li>
+            <li><span class="badge-num">5</span><span><b>不误导</b>：标题与封面需与内容一致，避免夸张诱导。</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="creator">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作指南</span>
+        <h2>在 pilpil 哔哩哔哩官网成为 UP 主：四条路径</h2>
+        <p>不同体量的创作者在 pilpil 官网上拥有相同的工具与面板。投稿、审核、数据、激励四个环节都能在创作中心查看，减少反复猜测规则带来的消耗。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>第一步 · 明确选题</h3>
+          <p>从你真正熟悉的领域出发，先做三条同类型内容测试反馈，再决定是否延续为固定栏目。选题说明比时长更能影响完播率。</p>
+        </article>
+        <article class="card">
+          <h3>第二步 · 规范制作</h3>
+          <p>封面信息层级清晰、字幕准确、素材来源可追溯。使用已获授权的音乐与影像素材，减少投稿后被要求修改的概率。</p>
+        </article>
+        <article class="card">
+          <h3>第三步 · 读懂数据</h3>
+          <p>关注三秒跳出率、平均观看时长与弹幕密度，而不是单看播放量。数据的价值在于定位问题，而不是制造焦虑。</p>
+        </article>
+        <article class="card">
+          <h3>第四步 · 稳定更新</h3>
+          <p>固定更新节奏比突击高产更有效。pilpil 官网的订阅提醒会帮助观众在更新时回到你的频道，长期累积才会形成回访。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社区动态</span>
+        <h2>pilpil 哔哩哔哩官网近期更新与活动</h2>
+        <p>以下为官网公开的近期动态，涵盖功能更新、创作激励与线下活动信息，帮助创作者与观众同步了解社区节奏。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>冬季新番专区上线</h3>
+          <p>pilpil 官网新增冬季新番专题页，集中呈现档期表、解说合集与弹幕礼仪提示，订阅后可在更新当日收到提醒。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-25">2026-11-25</time>
+          <h3>创作中心数据面板升级</h3>
+          <p>新增弹幕密度曲线与完播率对比，UP 主可以按单条视频查看观众停留节点，定位内容节奏问题。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>年度弹幕文化展启动</h3>
+          <p>以“同屏时刻”为主题的线上展厅开放，收录年度高密度弹幕片段与观众留言，观众可在 pilpil 官网预约参观。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-10">2026-11-10</time>
+          <h3>新人创作激励计划</h3>
+          <p>面向首次投稿的创作者提供流量扶持与评审反馈，覆盖动画解说、音乐翻唱、科技测评等方向。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于 pilpil 哔哩哔哩官网的常见疑问</h2>
+        <p>整理观众与创作者最常提出的问题，点击任意条目即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>pilpil 哔哩哔哩官网是什么类型的平台？</summary>
+          <p>pilpil 哔哩哔哩官网是以弹幕视频为核心的社区平台，覆盖番剧追更、原创投稿、直播间互动与二次元文化内容，同时为 UP 主提供创作与数据支持。</p>
+        </details>
+        <details>
+          <summary>如何在 pilpil 官网上投递视频作品？</summary>
+          <p>进入创作中心选择投稿，填写标题、简介与标签，上传符合规范的封面与视频文件。审核通常在数小时内完成，具体可在投稿状态中查看。</p>
+        </details>
+        <details>
+          <summary>弹幕可以关闭或调整显示方式吗？</summary>
+          <p>可以。播放器支持开关弹幕、调整透明度与字号层级，也可以开启纯净模式，在剧情关键段落只保留高赞弹幕。</p>
+        </details>
+        <details>
+          <summary>新手 UP 主如何获得第一批观众？</summary>
+          <p>建议固定更新节奏，参与官网公开的激励计划与话题活动，并在简介中说明内容方向。观众更愿意订阅能持续提供同类内容的主页。</p>
+        </details>
+        <details>
+          <summary>直播预约提醒在哪里查看？</summary>
+          <p>在主播主页点击预约后，开播提醒会出现在你的消息列表中，同时在 pilpil 官网首页的“即将开播”区域也会提示。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>pilpil哔哩哔哩官网</h3>
+        <p style="font-size:.9rem;color:#a9b4d0">以弹幕为共同语言的视频社区，连接番剧观众、原创创作者与直播间里的每一个同屏时刻。官网持续更新社区规范与创作指引，帮助内容被更多人认真看见。</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <ul>
+          <li><a href="#about">社区概览</a></li>
+          <li><a href="#discover">内容频道</a></li>
+          <li><a href="#channels">精选内容</a></li>
+          <li><a href="#culture">弹幕文化</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>创作者</h3>
+        <ul>
+          <li><a href="#creator">UP 主创作指南</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><button type="button" class="icon-btn" id="copyLinkBtn">复制官网链接</button></li>
+          <li><button type="button" class="icon-btn" id="submitBtn">投稿入口</button></li>
+          <li><button type="button" class="icon-btn" id="reportBtn">意见反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 pilpil哔哩哔哩官网 · 弹幕视频社区</span>
+      <span>内容为社区展示用途，请遵守弹幕礼仪与版权规范</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">填写你的作品方向与联系方式，编辑会在三个工作日内通过站内信回复。</p>
+    <form id="modalForm">
+      <label for="mName">创作者昵称</label>
+      <input id="mName" name="name" type="text" placeholder="例如：夜航剪辑室" required>
+      <label for="mTopic">作品方向</label>
+      <input id="mTopic" name="topic" type="text" placeholder="例如：番剧解说 / 音乐翻唱" required>
+      <label for="mMsg">作品说明</label>
+      <textarea id="mMsg" name="msg" rows="3" placeholder="简述内容主题与更新计划"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="modalCancel">取消</button>
+        <button type="submit" class="btn btn-primary">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function setActive(){
+    var pos=window.scrollY+120,best=null;
+    sections.forEach(function(s){ if(s.offsetTop<=pos) best=s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', best && a.getAttribute('href')==='#'+best.id);
+    });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var n=parseInt(like.getAttribute('data-count'),10)||0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        n=n-1;
+      }else{
+        like.classList.add('liked');
+        n=n+1;
+        showToast('已点赞，感谢你的反馈');
+      }
+      like.setAttribute('data-count',n);
+      like.textContent='♥ '+n;
+      return;
+    }
+    var save=e.target.closest('.save-btn');
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏，稍后可在个人主页查看':'已取消收藏');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#contentGrid .content-card'));
+  var input=document.getElementById('searchInput');
+  var hint=document.getElementById('searchHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=(c.getAttribute('data-tags')||'').toLowerCase();
+      var text=c.textContent.toLowerCase();
+      var okTag=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var okText=(!q)||text.indexOf(q)>-1||tags.indexOf(q)>-1;
+      var show=okTag&&okText;
+      c.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    var old=document.querySelector('#contentGrid .empty');
+    if(old) old.remove();
+    if(visible===0){
+      var d=document.createElement('div');
+      d.className='empty';
+      d.textContent='没有找到匹配的内容，请更换关键词或切换标签。';
+      document.getElementById('contentGrid').appendChild(d);
+    }
+    hint.textContent='当前显示 '+visible+' 条内容'+(currentFilter==='all'?'':' · 标签：'+currentFilter)+(q?' · 关键词：'+q:'');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  input.addEventListener('input',applyFilter);
+  input.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); applyFilter(); }});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>560);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+    showToast('已回到页面顶部');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('官网链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 模态框：投稿 / 反馈 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var modalForm=document.getElementById('modalForm');
+  var lastFocus=null;
+
+  function openModal(title,desc){
+    lastFocus=document.activeElement;
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    modal.classList.add('show');
+    var first=modal.querySelector('input');
+    if(first) setTimeout(function(){first.focus();},60);
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','填写你的作品方向与联系方式，编辑会在三个工作日内通过站内信回复。');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('意见反馈','告诉我们你在 pilpil 哔哩哔哩官网遇到的问题或建议，我们会定期整理并回复。');
+  });
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){ if(e.target===modal) closeModal(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&modal.classList.contains('show')) closeModal(); });
+  modalForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    modalForm.reset();
+    showToast('已提交，感谢你的信息');
+  });
+})();
+</script>
+</body>
+</html>
