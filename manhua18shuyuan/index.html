@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫画18+书源_漫画书源大全与阅读工具_漫画18+书源推荐</title>
+<meta name="description" content="漫画18+书源官网，提供漫画18+书源大全、阅读工具与书源推荐，涵盖多端适配的书源整理与更新说明，方便读者快速了解漫画18+书源的获取与使用。">
+<meta name="keywords" content="漫画18+书源,漫画书源,书源大全,漫画阅读工具,书源推荐">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.manga18source.example/">
+<meta property="og:title" content="漫画18+书源_漫画书源大全与阅读工具_漫画18+书源推荐">
+<meta property="og:description" content="漫画18+书源官网，提供漫画18+书源大全、阅读工具与书源推荐，帮助读者快速找到稳定可用的漫画书源。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "漫画18+书源",
+  "alternateName": "漫画18+书源官网",
+  "url": "https://www.manga18source.example/",
+  "inLanguage": "zh-CN",
+  "description": "漫画18+书源大全与阅读工具整理站点，提供漫画书源推荐、书源筛选与使用说明。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "漫画18+书源",
+    "url": "https://www.manga18source.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.manga18source.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#5b3fd1;
+  --brand-dark:#3d2a94;
+  --brand-light:#efeaff;
+  --accent:#e0507d;
+  --ink:#1c1b2a;
+  --ink-soft:#4a4960;
+  --line:#e2dff0;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,45,160,.10);
+  --shadow-hover:0 18px 44px rgba(60,45,160,.20);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;font-weight:800;letter-spacing:.2px;}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.25rem;font-weight:900;color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:.7rem;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(91,63,209,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid #d9d1fb;
+  color:var(--brand-dark);font-size:.95rem;font-weight:700;
+  padding:.5rem .85rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#241a5e 0%,#5b3fd1 52%,#8f6be8 100%);
+  color:#fff;padding:4.5rem 0 5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,80,125,.45),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);margin-bottom:.5em;}
+.hero h1 span{color:#ffd7e6;}
+.hero-lead{font-size:1.06rem;color:#e6e0ff;max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.8rem 1.5rem;border-radius:999px;font-weight:800;font-size:1rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 24px rgba(0,0,0,.22);}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);box-shadow:0 14px 32px rgba(0,0,0,.28);color:var(--brand-dark);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.22);color:#fff;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:2rem;max-width:30rem;
+}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.9rem 1rem;}
+.hero-stats b{display:block;font-size:1.5rem;line-height:1.2;}
+.hero-stats small{color:#dcd6ff;font-size:.82rem;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card h3{color:#fff;font-size:1.05rem;margin-bottom:.35em;}
+.hero-card p{color:#e3ddff;font-size:.9rem;margin:0;}
+
+/* Section base */
+section{padding:4rem 0;}
+.section-head{max-width:52rem;margin-bottom:2.2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--brand);background:var(--brand-light);
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:.9rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.05rem);}
+.section-head p{color:var(--ink-soft);margin-bottom:0;}
+.alt{background:#fff;}
+
+/* Search & filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.search-wrap{flex:1 1 260px;position:relative;}
+.search-wrap input{
+  width:100%;padding:.78rem 1rem .78rem 2.6rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.98rem;color:var(--ink);
+  box-shadow:0 4px 14px rgba(60,45,160,.06);
+}
+.search-wrap::before{
+  content:"🔍";position:absolute;left:1rem;top:50%;transform:translateY(-50%);
+  font-size:.95rem;opacity:.65;
+}
+.search-wrap input::placeholder{color:#9a98b3;}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;}
+.tag-btn{
+  padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cfc4fb;}
+.card-thumb{position:relative;aspect-ratio:16/10;background:var(--brand-light);overflow:hidden;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,27,42,.78);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;margin-bottom:.4em;}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1;margin-bottom:.9rem;}
+.card-meta{font-size:.8rem;color:#7c7a95;margin-bottom:.9rem;display:flex;gap:.8rem;flex-wrap:wrap;}
+.card-actions{display:flex;gap:.5rem;align-items:center;border-top:1px dashed var(--line);padding-top:.85rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:var(--bg);
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;
+  font-size:.85rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.icon-btn.liked{background:#ffe9f0;border-color:#f3a8c2;color:#c02a5c;}
+.icon-btn.fav{background:#eef0ff;border-color:#b8c0ff;color:#3d2f9c;}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;
+}
+
+/* Feature list */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem;}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.4rem;
+  border:1px solid var(--line);transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.feature .no{
+  display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:.8rem;
+  background:linear-gradient(135deg,var(--brand),#8f6be8);color:#fff;font-weight:900;
+  margin-bottom:1rem;
+}
+.feature h3{font-size:1.05rem;}
+.feature p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  font-size:2.1rem;font-weight:900;color:var(--brand-light);
+  position:absolute;top:.7rem;right:1rem;line-height:1;
+}
+.step h3{font-size:1.02rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* Article / FAQ */
+.article{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:2rem;box-shadow:var(--shadow);
+}
+.article h3{font-size:1.18rem;margin-top:1.6rem;}
+.article h3:first-child{margin-top:0;}
+.article p,.article li{color:var(--ink-soft);font-size:.98rem;}
+.article ul{margin:0 0 1.2em;padding-left:1.2em;list-style:disc;}
+.article li{margin-bottom:.45em;}
+.faq{display:grid;gap:.8rem;margin-top:1.4rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:800;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .chev{transition:transform .25s;color:var(--brand);font-size:1.1rem;}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.95rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.1rem 1.1rem;}
+
+/* News list */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.15rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1.1rem;
+  transition:box-shadow .25s,transform .25s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.news-date{
+  background:var(--brand-light);color:var(--brand-dark);border-radius:12px;
+  padding:.6rem .8rem;text-align:center;font-weight:800;font-size:.85rem;
+  line-height:1.3;min-width:4.6rem;
+}
+.news-date b{display:block;font-size:1.25rem;}
+.news-item h3{font-size:1.02rem;margin-bottom:.35em;}
+.news-item p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* About / CTA */
+.cta{
+  background:linear-gradient(135deg,#2b1f6b,#5b3fd1 60%,#e0507d);
+  color:#fff;border-radius:24px;padding:2.6rem 2.2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(60,45,160,.28);
+}
+.cta h2{font-size:clamp(1.4rem,2.6vw,1.95rem);}
+.cta p{color:#e8e2ff;margin-bottom:0;}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem;}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);}
+.cta .btn-ghost{background:rgba(255,255,255,.14);}
+
+/* Footer */
+.site-footer{background:#17142b;color:#bfb9e0;padding:3rem 0 1.6rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9em;}
+.site-footer p{font-size:.9rem;color:#a9a2cc;}
+.site-footer a{color:#cfc8f5;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul li{margin-bottom:.55em;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;color:#8d86b0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;
+  width:3rem;height:3rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.2rem;font-weight:900;
+  box-shadow:0 10px 24px rgba(91,63,209,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-dark);}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:#1c1b2a;color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;z-index:90;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,16,50,.62);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-backdrop.show{display:flex;}
+.modal{
+  background:#fff;border-radius:20px;max-width:480px;width:100%;
+  padding:1.8rem;box-shadow:0 30px 70px rgba(20,10,60,.4);
+  max-height:85vh;overflow:auto;
+}
+.modal h3{font-size:1.2rem;}
+.modal p{font-size:.93rem;color:var(--ink-soft);}
+.modal-close{
+  float:right;background:var(--bg);border:1px solid var(--line);border-radius:50%;
+  width:2.2rem;height:2.2rem;font-size:1rem;cursor:pointer;color:var(--ink-soft);
+}
+.modal-close:hover{background:var(--brand-light);color:var(--brand-dark);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero{padding:3.4rem 0 3.8rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;}
+  .main-nav a{padding:.7rem .9rem;}
+  .header-inner{position:relative;}
+  section{padding:2.8rem 0;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .article{padding:1.4rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .news-date{display:inline-flex;gap:.4rem;align-items:baseline;justify-content:center;}
+  .news-date b{display:inline;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  .card-actions{flex-wrap:wrap;}
+  .btn{padding:.7rem 1.2rem;font-size:.95rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="漫画18+书源 首页">
+      <span class="logo-mark" aria-hidden="true">漫</span>
+      <span>漫画18+书源</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#sources">书源大全</a></li>
+        <li><a href="#features">核心优势</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">漫画18+书源 · 官方整理</span>
+        <h1 id="heroTitle">漫画18+书源<span>，让每一次翻页都顺畅</span></h1>
+        <p class="hero-lead">这里汇集持续维护的漫画18+书源清单、阅读工具说明与筛选方法。无论你使用手机、平板还是电脑，都能按清晰的分组找到适合自己的漫画书源，并了解更新节奏、使用注意点与常见问题。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#sources">查看书源大全</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>320+</b><small>已收录书源条目</small></div>
+          <div><b>18</b><small>细分书源分类</small></div>
+          <div><b>每日</b><small>书源状态巡检</small></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本月推荐书源">
+        <img src="https://picsum.photos/seed/manga18sourcehero/720/450" alt="漫画18+书源推荐卡片展示多端漫画阅读界面与书源分组" loading="lazy" width="720" height="450">
+        <h3>本月主推：多线备用书源组合</h3>
+        <p>单条漫画18+书源失效并不可怕，关键是准备两到三条可替换线路。组合式配置能显著降低卡顿与断更带来的影响。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="sources" class="alt" aria-labelledby="sourcesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">书源大全</span>
+        <h2 id="sourcesTitle">按类别浏览漫画18+书源</h2>
+        <p>下列书源按资源类型、更新速度与适配端分组，支持关键词搜索与标签筛选。点击卡片下方的按钮可以点赞或收藏，状态会在当前页面即时显示。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <label for="srcSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索书源</label>
+          <input id="srcSearch" type="search" placeholder="输入书名、类型或书源名称，例如：韩漫、日漫、高清" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="书源标签筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="日漫" aria-pressed="false">日漫</button>
+          <button class="tag-btn" data-tag="韩漫" aria-pressed="false">韩漫</button>
+          <button class="tag-btn" data-tag="高清" aria-pressed="false">高清</button>
+          <button class="tag-btn" data-tag="实时更新" aria-pressed="false">实时更新</button>
+        </div>
+      </div>
+
+      <div class="grid" id="sourceGrid">
+        <article class="card" data-tag="日漫 实时更新" data-keywords="樱花漫线 日漫 连载 更新快">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/manga18src01/640/400" alt="樱花漫线漫画18+书源卡片的日系连载资源预览图" loading="lazy" width="640" height="400">
+            <span class="card-badge">日漫 · 连载</span>
+          </div>
+          <div class="card-body">
+            <h3>樱花漫线</h3>
+            <p>专注日系连载作品的漫画书源，章节索引清晰，适合追更型读者。支持多端同步阅读进度，翻页响应稳定。</p>
+            <div class="card-meta"><span>更新频率：每日</span><span>适配：手机 / 平板</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为樱花漫线点赞">👍 点赞 <span class="like-num">186</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏樱花漫线">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="韩漫 高清" data-keywords="蓝莓书源 韩漫 高清 竖屏">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/manga18src02/640/400" alt="蓝莓书源漫画18+书源的竖屏高清韩漫资源展示" loading="lazy" width="640" height="400">
+            <span class="card-badge">韩漫 · 高清</span>
+          </div>
+          <div class="card-body">
+            <h3>蓝莓书源</h3>
+            <p>主打竖屏条漫与高清图源，图像压缩克制，适合大屏设备阅读。目录结构规整，便于按卷查找。</p>
+            <div class="card-meta"><span>更新频率：隔日</span><span>适配：平板 / PC</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为蓝莓书源点赞">👍 点赞 <span class="like-num">142</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏蓝莓书源">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日漫 高清 实时更新" data-keywords="星轨漫画源 日漫 高清 稳定">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/manga18src03/640/400" alt="星轨漫画源漫画18+书源的稳定线路与高清图源示意" loading="lazy" width="640" height="400">
+            <span class="card-badge">高稳定 · 双线</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨漫画源</h3>
+            <p>采用主备双线路设计，主线路拥堵时自动提示切换。适合对连续性要求较高的读者，漫画18+书源分类做得比较细。</p>
+            <div class="card-meta"><span>更新频率：每日</span><span>适配：全端</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为星轨漫画源点赞">👍 点赞 <span class="like-num">231</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏星轨漫画源">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="韩漫 实时更新" data-keywords="海盐书屋 韩漫 都市 追更">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/manga18src04/640/400" alt="海盐书屋漫画书源收录的都市题材韩漫作品封面拼图" loading="lazy" width="640" height="400">
+            <span class="card-badge">韩漫 · 都市</span>
+          </div>
+          <div class="card-body">
+            <h3>海盐书屋</h3>
+            <p>以都市、职场与日常题材见长，章节更新及时。条目附带简短的资源说明，帮助读者快速判断是否合口味。</p>
+            <div class="card-meta"><span>更新频率：每日</span><span>适配：手机</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为海盐书屋点赞">👍 点赞 <span class="like-num">97</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏海盐书屋">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日漫 高清" data-keywords="墨色工坊 日漫 高清 复古 画质">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/manga18src05/640/400" alt="墨色工坊漫画18+书源的复古日漫高清扫描页效果" loading="lazy" width="640" height="400">
+            <span class="card-badge">日漫 · 画质优先</span>
+          </div>
+          <div class="card-body">
+            <h3>墨色工坊</h3>
+            <p>偏向画质优先的书源，适合收藏型读者。部分老作品经过重新整理，分卷标注完整，阅读体验接近纸质翻页节奏。</p>
+            <div class="card-meta"><span>更新频率：每周整理</span><span>适配：PC / 平板</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为墨色工坊点赞">👍 点赞 <span class="like-num">118</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏墨色工坊">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="韩漫 高清 实时更新" data-keywords="夜航书架 韩漫 高清 追更 条漫">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/manga18src06/640/400" alt="夜航书架漫画书源页面的条漫竖向阅读与书源配置界面" loading="lazy" width="640" height="400">
+            <span class="card-badge">韩漫 · 条漫</span>
+          </div>
+          <div class="card-body">
+            <h3>夜航书架</h3>
+            <p>条漫阅读优化明显，长图加载分片处理，弱网环境下也不容易中断。漫画18+书源条目附带维护时间记录。</p>
+            <div class="card-meta"><span>更新频率：每日</span><span>适配：手机</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为夜航书架点赞">👍 点赞 <span class="like-num">163</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-label="收藏夜航书架">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden style="margin-top:1.4rem;color:var(--ink-soft);text-align:center;">没有找到匹配的书源，换个关键词试试，例如“日漫”“高清”“实时更新”。</p>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">核心优势</span>
+        <h2 id="featuresTitle">为什么漫画18+书源值得长期使用</h2>
+        <p>书源的价值不在数量堆砌，而在能否持续可用。我们把筛选、巡检与说明做成一套流程，让每一条漫画书源都带有清楚的定位。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="no">1</div>
+          <h3>分组清晰，按需取用</h3>
+          <p>依照资源类型、清晰度与更新节奏划分漫画书源，读者不必逐条试错，直接找到与自己阅读习惯匹配的条目。</p>
+        </div>
+        <div class="feature">
+          <div class="no">2</div>
+          <h3>状态巡检，及时替换</h3>
+          <p>对已收录的漫画18+书源进行周期性可用性检查，失效条目会被标注，并给出可替代的备用线路建议。</p>
+        </div>
+        <div class="feature">
+          <div class="no">3</div>
+          <h3>多端适配，阅读一致</h3>
+          <p>手机、平板与电脑端的版式差异在整理阶段就已考虑，书源说明中会注明适合的屏幕方向与翻页方式。</p>
+        </div>
+        <div class="feature">
+          <div class="no">4</div>
+          <h3>说明详实，降低门槛</h3>
+          <p>每条书源都配有简短介绍，说明题材倾向与常见问题，新手也能在不看长篇文档的情况下完成基本配置。</p>
+        </div>
+        <div class="feature">
+          <div class="no">5</div>
+          <h3>更新透明，节奏可控</h3>
+          <p>更新频率与检查时间公开标注，读者可以据此判断追更节奏，避免在冷门条目上反复等待。</p>
+        </div>
+        <div class="feature">
+          <div class="no">6</div>
+          <h3>反馈通道，持续优化</h3>
+          <p>页内提供反馈入口，收录建议、失效报告与分类调整意见都会被记录，作为下一轮漫画书源整理的依据。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2 id="guideTitle">四步完成漫画18+书源配置</h2>
+        <p>流程尽量简化，核心思路是“先选类型、再配线路、最后留备用”。按顺序操作，一般十余分钟即可完成。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定阅读场景</h3>
+          <p>先想清楚主要用手机还是平板阅读，是追连续更新，还是补完旧作。场景不同，适合的漫画18+书源也完全不同。</p>
+        </div>
+        <div class="step">
+          <h3>挑选主书源</h3>
+          <p>从书源大全中按标签筛选，优先选择更新频率稳定、说明完整的条目作为主线路，先小范围试用几章。</p>
+        </div>
+        <div class="step">
+          <h3>添加备用线路</h3>
+          <p>为每个主书源准备一到两条备用漫画书源，遇到加载缓慢或章节缺失时可以直接切换，而不必重新搜索。</p>
+        </div>
+        <div class="step">
+          <h3>收藏并定期检查</h3>
+          <p>把常用条目加入收藏，每隔一段时间回来看一次更新标注，及时替换掉长期无更新的漫画18+书源。</p>
+        </div>
+      </div>
+
+      <div class="article" style="margin-top:2.2rem;">
+        <h3>书源选择的三条实用经验</h3>
+        <p>第一，追求稳定比追求齐全更重要。一个能持续更新、章节完整的漫画18+书源，价值往往高于十几条时好时坏的条目。第二，同题材建议保留多条线路，但不要无限扩展，线路太多反而会增加维护成本。第三，优先关注图像加载方式而不是封面数量，分片加载与懒加载做得好的书源，在弱网环境下的体验差异非常明显。</p>
+        <p>此外，阅读进度同步是一项容易被忽略的细节。部分漫画书源在跨端切换时会出现进度错位，配置前可以先用同一部作品在两台设备上测试几章，确认无误后再长期使用。对于习惯夜间阅读的读者，还要留意书源是否支持深色背景与亮度调节，这直接关系到长时间阅读的舒适度。</p>
+        <h3>关于更新节奏的理解</h3>
+        <p>更新频率并非越快越好。标注为“每日”的漫画18+书源通常维护投入较高，但也更容易出现短时波动；“每周整理”的书源更新间隔较长，却往往在画质和目录完整性上更可靠。读者可以根据自己是追更型还是补完型来做出取舍，而不必一味追求最高频率。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">资讯动态</span>
+        <h2 id="newsTitle">漫画18+书源近期更新与观察</h2>
+        <p>以下内容记录书源巡检结果、分类调整与读者反馈的集中问题，便于快速了解近期变化。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>03</b>12月</div>
+          <div>
+            <h3>新一轮书源巡检完成，六条线路状态更新</h3>
+            <p>本次巡检覆盖全部已收录的漫画18+书源，其中六条线路调整了可用性标注，两条冷门书源完成分类归并，阅读入口更集中，筛选效率有所提升。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>21</b>11月</div>
+          <div>
+            <h3>竖屏条漫阅读体验优化说明</h3>
+            <p>针对条漫类漫画书源，整理小组补充了分片加载与缓存策略的说明，弱网环境下的断图概率明显下降，长图连续阅读更加连贯。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>09</b>11月</div>
+          <div>
+            <h3>读者反馈集中问题：进度不同步怎么办</h3>
+            <p>本月反馈中，跨端阅读进度不同步的咨询最为集中。经排查，多数情况与书源的章节索引方式有关，建议优先选择目录标注完整的条目。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>27</b>10月</div>
+          <div>
+            <h3>新增画质优先分类，方便收藏型读者</h3>
+            <p>面向重视图像细节的读者，书源大全新增画质优先分组，把高清图源集中的漫画书源单独列出，减少在低清条目间反复比较的时间。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于漫画18+书源的常见疑问</h2>
+        <p>点击问题即可展开解答，内容围绕书源配置、更新与切换等高频场景整理。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一条漫画18+书源失效后该怎么处理？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>优先切换到事先准备好的备用线路，而不是立即删除原书源。多数失效属于短时波动，间隔一段时间后可能恢复。若连续多日无法访问，再考虑从收藏中移除，并替换为同分类的其他条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一部作品在不同书源里章节数不一样？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>各漫画书源的收录时间与整理方式存在差异，有的按卷合并，有的按话拆分，还有的只收录近期章节。判断时应以目录结构是否清晰、能否稳定连续阅读为主要依据，而不是单纯比较章节总数。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端和电脑端需要配置不同的书源吗？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>不强制区分，但建议根据屏幕特点做取舍。手机端更适合竖屏条漫与单页加载的书源，电脑端则可以选择目录层级更丰富的条目。若经常跨端阅读，优先挑选标注为“全端适配”的漫画18+书源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的书源太多，如何做减法？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>建议按题材保留两到三条即可，一条主用、一条备用、一条观察。定期查看更新标注，长时间无变化的条目可以移出收藏。收藏列表精简后，切换效率和排查问题的难度都会下降。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈新的书源或报告失效条目？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>页面底部提供了反馈入口，也可以通过页内按钮提交建议。提交时说明书源名称、所属分类与观察到的问题即可，整理小组会将其纳入下一轮漫画书源巡检计划。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把合适的漫画18+书源留在手边</h2>
+          <p>收藏常用的几条线路，遇到波动时按备用方案切换，阅读节奏就不会被打断。页面支持一键复制本页链接，方便在设备之间互相传递。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">🔗 复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="feedbackBtn">✉ 提交书源建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>漫画18+书源</h4>
+        <p>持续整理、筛选与巡检漫画书源，为不同设备与阅读习惯的读者提供清晰的条目说明与切换建议。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#sources">书源大全</a></li>
+          <li><a href="#features">核心优势</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门分类</h4>
+        <ul>
+          <li><a href="#sources">日漫书源</a></li>
+          <li><a href="#sources">韩漫书源</a></li>
+          <li><a href="#sources">高清图源</a></li>
+          <li><a href="#sources">实时更新线路</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">配置步骤</a></li>
+          <li><a href="#" id="footerFeedback">书源建议</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 漫画18+书源 · 内容仅供阅读与工具研究参考</span>
+      <span>本页所有书源信息均为整理说明，请遵守当地法律法规</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交书源建议</h3>
+    <p>请填写你想推荐或反馈的漫画18+书源名称与简要情况，整理小组会在巡检时统一查看。</p>
+    <label for="fbInput" style="display:block;font-weight:700;font-size:.9rem;margin:.6rem 0 .35rem;">书源名称或问题描述</label>
+    <textarea id="fbInput" rows="4" style="width:100%;padding:.8rem;border-radius:12px;border:1px solid var(--line);font-family:inherit;font-size:.95rem;" placeholder="例如：新增韩漫条漫线路，或某条书源近期加载缓慢"></textarea>
+    <div style="display:flex;gap:.6rem;margin-top:1rem;justify-content:flex-end;">
+      <button class="btn btn-ghost" type="button" id="modalCancel" style="background:var(--bg);color:var(--ink-soft);border-color:var(--line);">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit" style="background:var(--brand);color:#fff;">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(a){a.classList.remove('active');});
+      link.classList.add('active');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('srcSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sourceGrid .card'));
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag-btn'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visibleCount = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tag || '');
+      var keywords = (card.dataset.keywords || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) !== -1;
+      var kwOk = (kw === '') || keywords.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visibleCount++;
+    });
+    emptyNote.hidden = visibleCount > 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.dataset.tag;
+      tagButtons.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.closest('.card').querySelector('h3').textContent;
+      if(btn.classList.contains('fav')){
+        btn.classList.remove('fav');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏：' + name);
+      } else {
+        btn.classList.add('fav');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏：' + name);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var fbInput = document.getElementById('fbInput');
+  function openModal(){
+    backdrop.hidden = false;
+    backdrop.classList.add('show');
+    setTimeout(function(){ fbInput.focus(); }, 60);
+  }
+  function closeModal(){
+    backdrop.classList.remove('show');
+    backdrop.hidden = true;
+  }
+  document.getElementById('feedbackBtn').addEventListener('click', openModal);
+  document.getElementById('footerFeedback').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal();
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var val = fbInput.value.trim();
+    if(!val){
+      showToast('请先填写书源名称或问题描述');
+      return;
+    }
+    fbInput.value = '';
+    closeModal();
+    showToast('反馈已提交，感谢你的建议');
+  });
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
